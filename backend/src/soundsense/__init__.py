@@ -1,0 +1,2 @@
+"""SoundSense application package."""
+ 
